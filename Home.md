@@ -1,0 +1,2 @@
+Welcome to the GraphNet wiki!
+Graphnet is a Javascript graph library that is created as a module for the semantic UI framework. Whereas Graphnet dynamically renders all nodes and edges via websocket connections, node and edge positioning algorithms such as force, random, circular, and others are provided within the Graphnet as builtin modules. 
